@@ -149,7 +149,7 @@ def slug(n):
 
 # ---------------------------------------------------------------- HOME
 ALUMNI_Q = [("A big thing for me was seeing the history of Israel through actually seeing it, so I loved the hikes and the trips at Yeshivat Moreshet Yerushalayim.", "Daniel Braha", "Class of 2020"),
-     ("Over two incredible years at Yeshivat Moreshet Yerushalayim, I didn’t just learn Torah. I found a home, mentors I trust, and friendships that last forever.", "Sol Terzi", "Class of 2025"),
+     ("Over two incredible years at Yeshivat Moreshet Yerushalayim, I didn’t just learn Torah. I found a home, mentors I trust, and friendships that last forever.", "Solomon Terzi", "Class of 2025"),
      ("To me, Yeshivat Moreshet Yerushalayim was more than a year in Israel. It’s a lifetime investment that I continuously find paying returns throughout life.", "Ely Mamiye", "Class of 2023"),
      ("Yeshivat Moreshet Yerushalayim helped teach me about my heritage and helped me figure out my next steps.", "Victor Cohen", "Class of 2022"),
      ("Yeshivat Moreshet Yerushalayim gave me the foundation to one day, BeEzrat Hashem, lead a halakhic home.", "Albert Kroub", "Class of 2024"),
@@ -189,7 +189,7 @@ def home():
     texts = "".join('<div class="pt-tx" data-pd="%d" hidden><h3>%s</h3><p>%s</p>%s</div>' % (n, t, E(p), ('<p class="ded">%s</p>' % ded) if ded else "") for n, (t, img, p, ded) in enumerate(pil))
     desk = '<div class="pil-desk">%s<div class="pt-panel" id="pt-panel" role="region" aria-live="polite" hidden>%s</div></div>' % (tiles, texts)
     quotes = [
-        ("Over two incredible years at Yeshivat Moreshet Yerushalayim, I didn’t just learn Torah. I found a home, mentors I trust, and friendships that last forever.", "Sol Terzi, Class of 2025"),
+        ("Over two incredible years at Yeshivat Moreshet Yerushalayim, I didn’t just learn Torah. I found a home, mentors I trust, and friendships that last forever.", "Solomon Terzi, Class of 2025"),
         ("To me, Yeshivat Moreshet Yerushalayim was more than a year in Israel. It’s a lifetime investment that I continuously find paying returns throughout life.", "Ely Mamiye, Class of 2023"),
         ("My year in Yeshivat Moreshet Yerushalayim was transformative. The love I developed for the land of Israel will stay with me always.", "Jacob Cayre, Class of 2025"),
         ("Yeshivat Moreshet Yerushalayim gave me the foundation to one day, BeEzrat Hashem, lead a halakhic home.", "Albert Kroub, Class of 2024"),
